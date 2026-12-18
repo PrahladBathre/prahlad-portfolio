@@ -1,4 +1,4 @@
-import { ArrowUpRight, ArrowRight, Layers3, ShieldCheck, CircleDashed, Database } from "lucide-react";
+import { ArrowUpRight, ArrowRight, Layers3, ShieldCheck, CircleDashed, Database, Mail, CloudUpload, ChartNoAxesCombined } from "lucide-react";
 const Stack = ({ items }) => <div className="case-stack">{items.map((item) => <span key={item}>{item}</span>)}</div>;
 
 export default function WorkSection() {
@@ -6,21 +6,21 @@ export default function WorkSection() {
     <section className="work-section section-shell" id="work" aria-labelledby="work-title">
       <div className="section-heading-row">
         <div><p className="section-kicker">Selected work / 01—02</p><h2 className="section-title" id="work-title">Ideas, shaped into<br /><em>systems.</em></h2></div>
-        <p className="section-intro">A closer look at how I approach interfaces, application logic, and the decisions that connect them. Project status is stated plainly.</p>
+        <p className="section-intro">A mix of production engineering and independent product work. Each project is labelled by its actual status.</p>
       </div>
 
       <article className="case-card campsync-card">
-        <div className="case-topline"><span>01 / PERSONAL PROJECT</span><span className="case-status"><i /> In progress · partial live demo</span></div>
+        <div className="case-topline"><span>01 / FULL-STACK PROJECT</span><span className="case-status"><i /> Deployed · ongoing improvements</span></div>
         <div className="case-main-grid">
           <div className="case-copy">
-            <p className="case-category">DEPARTMENT MANAGEMENT / MERN</p>
+            <p className="case-category">ACADEMIC DEPARTMENT MANAGEMENT / MERN</p>
             <h3>CampSync<span className="case-title-period">.</span></h3>
-            <p className="case-description">A department-focused platform concept that brings academic workflows into one place, with separate access for different user roles.</p>
-            <div className="case-capabilities"><span>Department management</span><span>Authentication & RBAC</span><span>Academic resources</span><span>Dashboard & charts</span></div>
-            <div className="case-proof"><div><ShieldCheck size={17} /><span>Role-aware access patterns</span></div><div><Layers3 size={17} /><span>Full-stack MERN structure</span></div></div>
-            <Stack items={["MongoDB", "Express", "React", "Node.js", "JWT", "MVC"]} />
+            <p className="case-description">A full-stack academic management platform that centralises student, faculty, course, subject, grade, and attendance workflows with role-aware access and dashboards.</p>
+            <div className="case-capabilities"><span>Student & faculty management</span><span>Courses, grades & attendance</span><span>JWT authentication</span><span>Analytics dashboards</span><span>Media uploads & email</span></div>
+            <div className="case-proof"><div><ShieldCheck size={17} /><span>Protected routes, email verification & HttpOnly cookies</span></div><div><ChartNoAxesCombined size={17} /><span>Nivo dashboards with attendance and user statistics</span></div><div><CloudUpload size={17} /><span>Cloudinary uploads and Multer handling</span></div><div><Mail size={17} /><span>Nodemailer-powered email flows</span></div></div>
+            <Stack items={["React", "Material UI", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Axios", "Nivo", "Cloudinary", "Multer", "Nodemailer", "Render"]} />
             <div className="case-actions"><a className="case-primary-link" href="https://campsync.onrender.com/" target="_blank" rel="noreferrer">Open live demo <ArrowUpRight size={16} /></a><a className="case-secondary-link" href="https://github.com/PrahladBathre/CampSync" target="_blank" rel="noreferrer">Explore source <ArrowUpRight size={15} /></a></div>
-            <p className="case-caveat">The hosted demo is partial and the project is not currently used by a live user base. Socket.IO collaboration is still in progress.</p>
+            <p className="case-caveat">Built as a final-year project and deployed on Render. The application continues to receive design and backend improvements.</p>
           </div>
           <div className="case-visual campsync-visual">
             <div className="visual-glow" />
@@ -30,7 +30,7 @@ export default function WorkSection() {
             <span className="visual-index">CS / 001</span>
           </div>
         </div>
-        <div className="case-footer"><span>ENGINEERING FOCUS</span><span>Access control <i /> Data flow <i /> Product iteration</span><a href="https://github.com/PrahladBathre/CampSync" target="_blank" rel="noreferrer" aria-label="CampSync source code"><ArrowRight size={17} /></a></div>
+        <div className="case-footer"><span>ENGINEERING FOCUS</span><span>Access control <i /> Data flow <i /> Analytics <i /> Deployment</span><a href="https://github.com/PrahladBathre/CampSync" target="_blank" rel="noreferrer" aria-label="CampSync source code"><ArrowRight size={17} /></a></div>
       </article>
 
       <article className="case-card lms-card">
@@ -39,7 +39,7 @@ export default function WorkSection() {
           <div className="case-copy">
             <p className="case-category">HOTEL OPERATIONS / SYSTEM DESIGN</p>
             <h3>Lead Management<br /><span>System.</span></h3>
-            <p className="case-description">A hotel-oriented workflow concept for tracking enquiries and bookings. The current deliverable is the UI design; the backend and working workflows remain planned work.</p>
+            <p className="case-description">A hotel-oriented workflow concept for tracking enquiries and bookings. The current deliverable is the UI design; backend services and working workflows remain planned.</p>
             <div className="case-capabilities"><span>Lead pipeline — planned</span><span>Team assignment — planned</span><span>Venue booking — planned</span><span>Operational reports — planned</span></div>
             <div className="case-proof"><div><CircleDashed size={17} /><span>UI concept in progress</span></div><div><Database size={17} /><span>Data model under design</span></div></div>
             <Stack items={["React UI", "FastAPI planned", "PostgreSQL planned", "REST API planned"]} />
