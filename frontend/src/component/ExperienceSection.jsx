@@ -1,4 +1,4 @@
-import { ArrowUpRight, LockKeyhole, PanelsTopLeft, Database, Workflow, Server, Wrench } from "lucide-react";
+import { ArrowUpRight, LockKeyhole, PanelsTopLeft, Workflow, Server } from "lucide-react";
 export default function ExperienceSection() {
   return (
     <section className="experience-section section-shell" id="experience" aria-labelledby="experience-title">
